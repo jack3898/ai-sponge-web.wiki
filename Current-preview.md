@@ -2,7 +2,7 @@ I thought I would create this page to document the progress I am making with thi
 
 ## 19-06-2023
 
-So far, I have added OpenAI, voice aynthesis and a 3D environment with some example movements. Check out the video below to see how it is going!
+So far, I have added OpenAI, voice synthesis and a 3D environment with some example movements. Check out the video below to see how it is going!
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/nBUJyjqHmpQ/0.jpg)](https://www.youtube.com/watch?v=nBUJyjqHmpQ)
 
