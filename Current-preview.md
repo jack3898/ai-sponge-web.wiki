@@ -4,6 +4,7 @@ I thought I would create this page to document the progress I am making with thi
 
 - I created a new utils package which will be home to reusable units of javascript code.
 - I migrated the audio downloading to tRPC instead of express. Unfortunately, express was a bit more efficient with the audio download but I wanted to keep as many queries using tRPC as possible.
+- Audio now plays in the browser, rather than downloading a WAV.
 - I also set up websockets, which when you send a query to fetch the voice audio for a character, a websocket packet is sent to the 3d client so the camera can respond to who is talking.
 
 [![thumbnail](https://img.youtube.com/vi/nTCueTCOVss/0.jpg)](https://www.youtube.com/watch?v=nTCueTCOVss)
