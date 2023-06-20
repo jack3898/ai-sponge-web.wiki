@@ -1,10 +1,18 @@
 I thought I would create this page to document the progress I am making with this ai spongebob app. I will edit this document frequently and add new entries to show how it is going.
 
+## 20-06-2023
+
+Today I created a new utils package which will be home to reusable units of javascript code.
+I migrated the audio downloading to tRPC instead of express. Unfortunately, express was a bit more efficient with the audio download but I wanted to keep as many queries using tRPC as possible.
+I also set up websockets, which when you send a query to fetch the voice audio for a character, a websocket packet is sent to the 3d client so the camera can respond to who is talking.
+
+[![thumbnail](https://img.youtube.com/vi/nTCueTCOVss/0.jpg)](https://www.youtube.com/watch?v=nTCueTCOVss)
+
 ## 19-06-2023
 
 So far, I have added OpenAI, voice synthesis and a 3D environment with some example movements. Check out the video below to see how it is going!
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/nBUJyjqHmpQ/0.jpg)](https://www.youtube.com/watch?v=nBUJyjqHmpQ)
+[![thumbnail](https://img.youtube.com/vi/nBUJyjqHmpQ/0.jpg)](https://www.youtube.com/watch?v=nBUJyjqHmpQ)
 
 As you can see there's a lot to iron out, and the code is a bit shabby but it's coming along. :)
 
