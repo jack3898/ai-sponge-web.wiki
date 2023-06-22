@@ -7,7 +7,7 @@ I thought I would create this page to document the progress I am making with thi
 
 This was a decent challenge, because the client should request the new data only when the current audio track has finished! And the server should keep track of what line they are on for each subsequent request.
 
-[![thumbnail](https://img.youtube.com/vi/I1Vgrm7_Qk/0.jpg)](https://www.youtube.com/watch?v=I1Vgrm7_Qk)
+[![thumbnail](https://img.youtube.com/vi/-I1Vgrm7_Qk/0.jpg)](https://www.youtube.com/watch?v=-I1Vgrm7_Qk)
 
 ## 20-06-2023
 
