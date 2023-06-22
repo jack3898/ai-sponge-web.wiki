@@ -1,5 +1,14 @@
 I thought I would create this page to document the progress I am making with this ai spongebob app. I will edit this document frequently and add new entries to show how it is going.
 
+## 22-06-2023
+
+- The characters now talk to eachother without user input (except for when you click the "Start talking!" button)
+- The characters now look the character talking
+
+This was a decent challenge, because the client should request the new data only when the current audio track has finished! And the server should keep track of what line they are on for each subsequent request.
+
+[![thumbnail](https://img.youtube.com/vi/I1Vgrm7_Qk/0.jpg)](https://www.youtube.com/watch?v=I1Vgrm7_Qk)
+
 ## 20-06-2023
 
 - I created a new utils package which will be home to reusable units of javascript code.
